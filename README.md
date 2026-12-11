@@ -1,5 +1,6 @@
 # Wtermelon-Uber
 # 21-Watermelon-Seed-Uber
+
 Sign in
 
 Sign in screen: the Watermelon Ride logo, the heading "Where are you going today?", a phone number field, a Continue button, a Continue with email option and a terms note, on a cream background
@@ -7,6 +8,9 @@ Sign in screen: the Watermelon Ride logo, the heading "Where are you going today
 Phone number or email login. Calls user-service through api-gateway.
 
 <img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/d24aa453-0e14-4b9e-b4ec-2f1c9ae9cca8" />
+
+
+
 
 
 Request a ride
@@ -18,6 +22,9 @@ A map with pickup and destination, a choice between Watermelon Go and Watermelon
 <img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/21551e9d-20ad-4a6f-8845-a45c0e654b6e" />
 
 
+
+
+
 Ride tracking
 
 Ride tracking screen: a map with the driver's car and a dotted route, a banner reading "Trip to Praterstern 3", and a bottom sheet showing "Arriving in 3 min", driver Sami A. in a Toyota Aygo, Call, Message and Share buttons, and the fare
@@ -25,6 +32,9 @@ Ride tracking screen: a map with the driver's car and a dotted route, a banner r
 Driver ETA, driver and car details, and call, message and share buttons. Driver position comes from location-service, and status changes come from ride-service.
 
 <img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/0e33f125-ebea-4169-99a2-28ecbcf3be9c" />
+
+
+
 
 
 Driver app
@@ -39,6 +49,10 @@ A microservices-based ride-hailing backend inspired by Uber. The system is split
 > **Note:** This README was written from the repository's `docker-compose.yaml` and top-level file listing. Details about individual services' source code, build tooling, and the VPS test guide should be checked against those files before relying on them.
 
 <img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/afe2681d-133a-4f79-b5af-dc5ea8c22e8c" />
+
+
+
+
 
 
 <img width="1200" height="657" alt="image" src="https://github.com/user-attachments/assets/c4e41439-3d89-4f7e-b2fc-fb3423741db8" />
