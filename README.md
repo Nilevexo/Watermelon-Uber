@@ -112,11 +112,5 @@ See [`VPS-TEST-GUIDE.md`](VPS-TEST-GUIDE.md) for the testing steps used on the V
 - The compose file has a mix of shared and isolated databases. `user-service`, `driver-service`, `location-service`, and `payment-service` point to different PostgreSQL instances in some places, and several comments mark these as in-progress migrations.
 - `ride-service` has a commented-out entry for `mock-ride-service`. Uncomment it to run the mock instead of the real service.
 - The `rabbitmq` service is defined further down in the file than the services that depend on it. Compose handles this, but it is worth knowing when editing the file.
+<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/e17a59c1-5843-4030-837b-40b6262d7412" />
 
-## Team
-
-Team members are listed in [`team.json`](team.json).
-
-## License
-
-No license file was found in the top-level listing. Add one before others reuse this code.
