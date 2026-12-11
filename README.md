@@ -1,9 +1,50 @@
 # Wtermelon-Uber
 # 21-Watermelon-Seed-Uber
+Sign in
 
+Sign in screen: the Watermelon Ride logo, the heading "Where are you going today?", a phone number field, a Continue button, a Continue with email option and a terms note, on a cream background
+
+Phone number or email login. Calls user-service through api-gateway.
+
+<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/d24aa453-0e14-4b9e-b4ec-2f1c9ae9cca8" />
+
+
+Request a ride
+
+Request a ride screen: a map with a dotted route from pickup to destination, a search bar showing Praterstern 3, and a bottom sheet with Watermelon Go (€9.40) selected, Watermelon XL (€14.80), a Visa card and a Request Watermelon Go button
+
+A map with pickup and destination, a choice between Watermelon Go and Watermelon XL with prices, and the payment method. Pickup comes from location-service, ride creation goes to ride-service, and payment-service holds the fare.
+
+<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/21551e9d-20ad-4a6f-8845-a45c0e654b6e" />
+
+
+Ride tracking
+
+Ride tracking screen: a map with the driver's car and a dotted route, a banner reading "Trip to Praterstern 3", and a bottom sheet showing "Arriving in 3 min", driver Sami A. in a Toyota Aygo, Call, Message and Share buttons, and the fare
+
+Driver ETA, driver and car details, and call, message and share buttons. Driver position comes from location-service, and status changes come from ride-service.
+
+<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/0e33f125-ebea-4169-99a2-28ecbcf3be9c" />
+
+
+Driver app
+
+Driver app screen: a map with an Online status, today's earnings of €48.20 over 6 trips, and a new ride offer from Stephansplatz 1 to Praterstern 3 for €9.40 with Decline and Accept buttons
+
+An online toggle, today's earnings, and an incoming ride request with accept and decline. driver-service holds availability and profile, and ride-service sends the ride offers.
+
+The service links are inferred from docker-compose.yaml, not from the service code, so check them before building against them.
 A microservices-based ride-hailing backend inspired by Uber. The system is split into independent services for users, drivers, rides, location tracking, and payments, fronted by an API gateway, and run together with Docker Compose.
 
 > **Note:** This README was written from the repository's `docker-compose.yaml` and top-level file listing. Details about individual services' source code, build tooling, and the VPS test guide should be checked against those files before relying on them.
+
+<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/afe2681d-133a-4f79-b5af-dc5ea8c22e8c" />
+
+
+<img width="1200" height="657" alt="image" src="https://github.com/user-attachments/assets/c4e41439-3d89-4f7e-b2fc-fb3423741db8" />
+
+
+
 
 ## Architecture
 
@@ -112,5 +153,4 @@ See [`VPS-TEST-GUIDE.md`](VPS-TEST-GUIDE.md) for the testing steps used on the V
 - The compose file has a mix of shared and isolated databases. `user-service`, `driver-service`, `location-service`, and `payment-service` point to different PostgreSQL instances in some places, and several comments mark these as in-progress migrations.
 - `ride-service` has a commented-out entry for `mock-ride-service`. Uncomment it to run the mock instead of the real service.
 - The `rabbitmq` service is defined further down in the file than the services that depend on it. Compose handles this, but it is worth knowing when editing the file.
-<img width="217" height="467" alt="image" src="https://github.com/user-attachments/assets/e17a59c1-5843-4030-837b-40b6262d7412" />
 
